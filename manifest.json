@@ -1,0 +1,19 @@
+{
+  "name": "Portal República Checa — Legado Inca",
+  "short_name": "Portal CZ",
+  "description": "Portal de gestión para República Checa — Legado Inca",
+  "start_url": "/czech-portal/",
+  "scope": "/czech-portal/",
+  "display": "standalone",
+  "background_color": "#1A0A00",
+  "theme_color": "#1A0A00",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20fill%3D%27%231A0A00%27%2F%3E%3Ctext%20x%3D%27256%27%20y%3D%27380%27%20text-anchor%3D%27middle%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%27200%27%20font-weight%3D%27bold%27%20fill%3D%27%23C9A84C%27%3ECZ%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
